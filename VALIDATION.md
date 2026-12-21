@@ -1,5 +1,21 @@
 # Kiểm tra bản Release
 
+## iPhone 0.2.0 (3)
+
+- Build Debug cho iOS Simulator thành công, gồm app và extension được nhúng trong `SongLichiOS.app/PlugIns`.
+- Build Release cho đích iPhone thật (`generic/platform=iOS`, arm64) thành công với signing tắt để kiểm tra biên dịch/liên kết; đây không phải bản đã ký để cài lên thiết bị.
+- Xcode chạy app trên **iPhone 18 Pro / iOS 27.3** trong Device Hub. Đã xem giao diện và thực hiện thao tác trên máy mô phỏng.
+- Chuyển Dương, Âm, Song lịch trong app; các ô ngày và bảng tháng thay đổi đúng chế độ, không báo lỗi App Group.
+- Bộ đổi âm → dương nhận **1/11/2026 âm = 9/12/2026 dương**; áp dụng kết quả làm hai ô ngày và bảng tháng cùng chọn ngày đó.
+- Chuyển tháng dương từ 9/12/2026 sang 9/1/2027 và nhận 2/12/2026 âm. Nút Hôm nay trở về ngày hiện tại theo UTC+7.
+- Tìm thấy Song lịch trong thư viện widget iPhone; đã xem bản nhỏ/lớn và thêm widget lớn vào màn hình chính. Bộ khai báo hỗ trợ ba kích thước nhỏ/vừa/lớn.
+- Widget đọc được ngày và chế độ đã chọn trong app. Đã chuyển Dương/Âm/Song lịch trực tiếp trên widget, chuyển tháng, bấm Hôm nay và quan sát giao diện tải lại.
+- App đọc lại được lựa chọn từ widget khi mở lại. Tùy chọn ngày đối chiếu trong ô lịch được áp dụng trong app, xem trước và widget màn hình chính.
+- Icon iPhone xuất RGB 1024 px không có alpha; app có `CFBundleIcons.CFBundlePrimaryIcon.CFBundleIconName = AppIconiOS`.
+- Build lại app/widget macOS sau khi tách model và thêm nhánh UIKit thành công. Runner lõi vẫn qua **75.594 kiểm tra**, gồm toàn bộ 73.049 ngày trong 1900–2099 và 20 mốc Tết độc lập.
+
+Chưa cài hoặc kiểm thử trên iPhone thật; chưa xác nhận provisioning App Group cho tài khoản trên thiết bị vật lý. Chưa tạo IPA phân phối hay gửi App Store/TestFlight. Dữ liệu iPhone và Mac chưa đồng bộ iCloud.
+
 ## 0.1.1 (2) — icon ứng dụng
 
 - Kiểm tra đủ 10 slot AppIcon macOS và kích thước PNG tương ứng, từ 16 đến 1024 px.

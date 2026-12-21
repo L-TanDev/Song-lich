@@ -1,5 +1,12 @@
 # Thay đổi
 
+## iPhone 0.2.0 (3)
+
+- Thêm app iPhone và WidgetKit extension riêng, cùng scheme SongLich iPhone, hỗ trợ iOS 17+.
+- Giao diện cảm ứng gồm ba chế độ lịch, đổi ngày âm dương, chọn tháng nhuận, cài đặt và xem trước widget.
+- Dùng chung model, bảng tháng và mã widget với bản Mac; tách App Group theo từng nền tảng.
+- Bổ sung icon iPhone không có alpha và hướng dẫn IOS.md.
+
 ## 0.1.1 (2)
 
 - Thêm icon Song lịch riêng: tờ lịch với mặt trời và trăng, dùng màu đỏ, vàng, kem và xanh teal.

@@ -33,6 +33,127 @@
 		F28C5FCADB9C09E19FCF0DC8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3685E330EC5277A9DD5661C6 /* Assets.xcassets */; };
 		F94FFB12CDFE4E5D13040E05 /* CalendarWidgetIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CB3F4F30B3C41CE57EE85 /* CalendarWidgetIntent.swift */; };
 		FB1EA9F939ACC40B6A74BC43 /* SongLichWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F231F6FE549E641636571AA6 /* SongLichWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DCE56EE4B9BE7BC68EBB77D0 /* CalendarAppModel mac source */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BF121E8F6B984E47F96898D4";
+		};
+		AA9917A14C6070BD192D49BD /* Embed iOS Widget */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D4C0A62D2783C58E47E244AB";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		CFE20E424CA87F5CBE7B536E /* iOS app source 0 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "927806F63633371371C94187";
+		};
+		A0E7C702299031C7F9300319 /* iOS app source 1 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F68E5B2B1884494BC9B52BDA";
+		};
+		ED2DE9257C74526BA08611FF /* iOS app source 2 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3C43F4A65414B59A403C15F3";
+		};
+		DA5D29E5287C0BB2A8C3BA0E /* iOS app source 3 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9C43F795DB9D1CA8340F4C06";
+		};
+		21CD71617284E0CB1D57DCF5 /* iOS app source 4 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5BD89E32ECC2DB1BB46D2AB2";
+		};
+		96CCEC24D7CE770062636DEE /* iOS app source 5 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "650CB3F4F30B3C41CE57EE85";
+		};
+		AD60EAD7E313DD51ECFC9FD5 /* iOS app source 6 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5A15BF0999649A13533BDA2B";
+		};
+		0CBC6C5DCD54003F24E0318E /* iOS app source 7 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BF121E8F6B984E47F96898D4";
+		};
+		E24BA2501D3F2C7405BBEE2F /* iOS app source 8 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "4AF79B36CE5C092D4D02BBBD";
+		};
+		A81B20BFC2E642F1927E5994 /* iOS app source 9 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "93D2821981BEC41C2DF4C98A";
+		};
+		3AE08BA67A14EC95F7664E12 /* iOS app source 10 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9106896E67F0E50DDD2B32D6";
+		};
+		F12ED77145D80F1A2A7BDEFF /* iOS app framework 0 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "12A4B3D6AC4FAB9D19A11202";
+		};
+		63E85B678F9819C3C3503E3B /* iOS app framework 1 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "826B0517F094852F30BAF771";
+		};
+		1ACA595B6A89AFCA747B77EB /* iOS app framework 2 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BB0EB652D5FBE6A4EFC9915F";
+		};
+		021A4A3F3565B35D34D83A8A /* iOS app asset catalog */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3685E330EC5277A9DD5661C6";
+		};
+		5CC2421869D0D584F67C295E /* iOS widget source 0 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "927806F63633371371C94187";
+		};
+		E6B6D7151C05F55BB8E957F2 /* iOS widget source 1 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F68E5B2B1884494BC9B52BDA";
+		};
+		B63B8AF14FB46E58DA581821 /* iOS widget source 2 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3C43F4A65414B59A403C15F3";
+		};
+		5E925224B30B170AA1230284 /* iOS widget source 3 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9C43F795DB9D1CA8340F4C06";
+		};
+		581090F1A6CAAC94B7E429A8 /* iOS widget source 4 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5BD89E32ECC2DB1BB46D2AB2";
+		};
+		C5B02B7B07F0398BEE70FF47 /* iOS widget source 5 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "650CB3F4F30B3C41CE57EE85";
+		};
+		B134E5DF7BEB2861A0A2F1CD /* iOS widget source 6 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5A15BF0999649A13533BDA2B";
+		};
+		5EA904F98E04A1B0646A1B10 /* iOS widget source 7 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07AC4AEDB21C8BCDBEDB7E74";
+		};
+		A7537031F081270B67BB10BC /* iOS widget framework 0 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "12A4B3D6AC4FAB9D19A11202";
+		};
+		14724F6635FFA5F378EF0F6B /* iOS widget framework 1 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "826B0517F094852F30BAF771";
+		};
+		5B4A914C3BDC758E1BE62C6E /* iOS widget framework 2 */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BB0EB652D5FBE6A4EFC9915F";
+		};
+		57713BC5902E931FB0FF5CA6 /* iOS widget asset catalog */ = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3685E330EC5277A9DD5661C6";
+		};
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -50,6 +171,13 @@
 			remoteGlobalIDString = 704A160D8849979DE00DDB64;
 			remoteInfo = SongLichWidget;
 		};
+		A21D5EBEEE47CF2A914A45ED /* iOS widget proxy */ = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "98F54143AB4E86B28C3AFEE0";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "05C86B216611CEF292375903";
+			"remoteInfo" = "SongLichiOSWidget";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -63,6 +191,17 @@
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55436AF825E0FB5CC027FBE3 /* Embed iOS App Extensions */ = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"dstPath" = "";
+			"dstSubfolderSpec" = "13";
+			"files" = (
+				"AA9917A14C6070BD192D49BD",
+			);
+			"name" = "Embed App Extensions";
+			"runOnlyForDeploymentPostprocessing" = "0";
 		};
 /* End PBXCopyFilesBuildPhase section */
 
@@ -100,6 +239,68 @@
 		F68E5B2B1884494BC9B52BDA /* CalendarState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarState.swift; sourceTree = "<group>"; };
 		FAC3D7FB66EBB5C972803112 /* CoreChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreChecks.swift; sourceTree = "<group>"; };
 		FD0A928482901FDE699E39FA /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+		BF121E8F6B984E47F96898D4 /* ref-CalendarAppModel.swift */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "CalendarAppModel.swift";
+			"sourceTree" = "<group>";
+		};
+		4AF79B36CE5C092D4D02BBBD /* ref-SongLichiOSApp.swift */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "SongLichiOSApp.swift";
+			"sourceTree" = "<group>";
+		};
+		93D2821981BEC41C2DF4C98A /* ref-CalendarPhoneView.swift */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "CalendarPhoneView.swift";
+			"sourceTree" = "<group>";
+		};
+		9106896E67F0E50DDD2B32D6 /* ref-PhoneDateConverter.swift */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "PhoneDateConverter.swift";
+			"sourceTree" = "<group>";
+		};
+		99CF2D132C375A36C5CB2701 /* ref-iOS.xcconfig */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xcconfig";
+			"path" = "iOS.xcconfig";
+			"sourceTree" = "<group>";
+		};
+		5DBFA70A0F6F74E62CD91433 /* ref-iOS.entitlements */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "iOS.entitlements";
+			"sourceTree" = "<group>";
+		};
+		392C6A6CFCE345075A46E3B2 /* ref-iOS-App-Info.plist */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "iOS-App-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		23BF077B3FDAD300985485E6 /* ref-iOS-Widget-Info.plist */ = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "iOS-Widget-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		B0EE22233096994114CDDE04 /* iOS app product */ = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "SongLichiOS.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		D4C0A62D2783C58E47E244AB /* iOS widget product */ = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.app-extension";
+			"includeInIndex" = "0";
+			"path" = "SongLichiOSWidget.appex";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -130,12 +331,33 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AB214A580EC6038369B2AF7F /* iOS app frameworks phase */ = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"F12ED77145D80F1A2A7BDEFF",
+				"63E85B678F9819C3C3503E3B",
+				"1ACA595B6A89AFCA747B77EB",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		71833C50257908B16442FC97 /* iOS widget frameworks phase */ = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"A7537031F081270B67BB10BC",
+				"14724F6635FFA5F378EF0F6B",
+				"5B4A914C3BDC758E1BE62C6E",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		2EB56BE3C2D93CDAB0C52E67 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
+				2B13B722D66264F9DE5C2EA2,
 				CD598058E1B15FE33925ED4D /* CalendarCore */,
 				FB41A1855A38AA7207CC1FAB /* SharedUI */,
 				FC4A695F02A8A53A129DCB9A /* App */,
@@ -175,6 +397,10 @@
 		8851142DA56FD885CE668A16 /* Config */ = {
 			isa = PBXGroup;
 			children = (
+				99CF2D132C375A36C5CB2701,
+				5DBFA70A0F6F74E62CD91433,
+				392C6A6CFCE345075A46E3B2,
+				23BF077B3FDAD300985485E6,
 				76127F5F7EC36DCF897C0870 /* App-Info.plist */,
 				E547F4B9C9ED79FE7A55A583 /* App.entitlements */,
 				70D166A1EA19A4DF03414FBD /* Shared.xcconfig */,
@@ -237,6 +463,7 @@
 		FC4A695F02A8A53A129DCB9A /* App */ = {
 			isa = PBXGroup;
 			children = (
+				BF121E8F6B984E47F96898D4,
 				4ABF0B64A51C6C3CEDA2EEB2 /* SongLichApp.swift */,
 			);
 			path = App;
@@ -245,12 +472,24 @@
 		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				B0EE22233096994114CDDE04,
+				D4C0A62D2783C58E47E244AB,
 				8BCD5BC4CDFDF0918087C782 /* SongLich.app */,
 				F231F6FE549E641636571AA6 /* SongLichWidget.appex */,
 				F219C0274590DA45E4BEF1EA /* SongLichTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
+		};
+		2B13B722D66264F9DE5C2EA2 /* iOS source group */ = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"4AF79B36CE5C092D4D02BBBD",
+				"93D2821981BEC41C2DF4C98A",
+				"9106896E67F0E50DDD2B32D6",
+			);
+			"path" = "iOS";
+			"sourceTree" = "<group>";
 		};
 /* End PBXGroup section */
 
@@ -309,6 +548,42 @@
 			productReference = 8BCD5BC4CDFDF0918087C782 /* SongLich.app */;
 			productType = "com.apple.product-type.application";
 		};
+		5C9976696A05C1A0CC754E4B /* iOS app target */ = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "1174C245F870C30422B8A9DC";
+			"buildPhases" = (
+				"E7D18E7745EA94117D47744A",
+				"AB214A580EC6038369B2AF7F",
+				"6FDB0CBFC6831F6993C2348B",
+				"55436AF825E0FB5CC027FBE3",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"44814EA07C75DEB7077802B8",
+			);
+			"name" = "SongLichiOS";
+			"productName" = "SongLichiOS";
+			"productReference" = "B0EE22233096994114CDDE04";
+			"productType" = "com.apple.product-type.application";
+		};
+		05C86B216611CEF292375903 /* iOS widget target */ = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "40D06BBD503870D392B4030B";
+			"buildPhases" = (
+				"B6508728B4B71A8931E5003B",
+				"71833C50257908B16442FC97",
+				"6A2AB61D27DBC63078ACA11C",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"name" = "SongLichiOSWidget";
+			"productName" = "SongLichiOSWidget";
+			"productReference" = "D4C0A62D2783C58E47E244AB";
+			"productType" = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -364,6 +639,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				5C9976696A05C1A0CC754E4B,
+				05C86B216611CEF292375903,
 				C13732C8E715C9BEE4FA51C9 /* SongLich */,
 				704A160D8849979DE00DDB64 /* SongLichWidget */,
 				64BCB755386F844C96A2A5B0 /* SongLichTests */,
@@ -395,6 +672,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6FDB0CBFC6831F6993C2348B /* iOS app resources phase */ = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"021A4A3F3565B35D34D83A8A",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		6A2AB61D27DBC63078ACA11C /* iOS widget resources phase */ = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"57713BC5902E931FB0FF5CA6",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -417,6 +710,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DCE56EE4B9BE7BC68EBB77D0,
 				79B94858953E7BA2DE29CAD9 /* Astronomy.swift in Sources */,
 				08054EDFE640EA68B7A0F094 /* CalendarState.swift in Sources */,
 				D1019F0821B9171CC513CA36 /* CivilDate.swift in Sources */,
@@ -436,6 +730,39 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E7D18E7745EA94117D47744A /* iOS app source phase */ = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"CFE20E424CA87F5CBE7B536E",
+				"A0E7C702299031C7F9300319",
+				"ED2DE9257C74526BA08611FF",
+				"DA5D29E5287C0BB2A8C3BA0E",
+				"21CD71617284E0CB1D57DCF5",
+				"96CCEC24D7CE770062636DEE",
+				"AD60EAD7E313DD51ECFC9FD5",
+				"0CBC6C5DCD54003F24E0318E",
+				"E24BA2501D3F2C7405BBEE2F",
+				"A81B20BFC2E642F1927E5994",
+				"3AE08BA67A14EC95F7664E12",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		B6508728B4B71A8931E5003B /* iOS widget source phase */ = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"5CC2421869D0D584F67C295E",
+				"E6B6D7151C05F55BB8E957F2",
+				"B63B8AF14FB46E58DA581821",
+				"5E925224B30B170AA1230284",
+				"581090F1A6CAAC94B7E429A8",
+				"C5B02B7B07F0398BEE70FF47",
+				"B134E5DF7BEB2861A0A2F1CD",
+				"5EA904F98E04A1B0646A1B10",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -448,6 +775,11 @@
 			isa = PBXTargetDependency;
 			target = 704A160D8849979DE00DDB64 /* SongLichWidget */;
 			targetProxy = FEB1F4BBF36C688F8DE16BD8 /* PBXContainerItemProxy */;
+		};
+		44814EA07C75DEB7077802B8 /* iOS widget dependency */ = {
+			"isa" = "PBXTargetDependency";
+			"target" = "05C86B216611CEF292375903";
+			"targetProxy" = "A21D5EBEEE47CF2A914A45ED";
 		};
 /* End PBXTargetDependency section */
 
@@ -579,6 +911,78 @@
 			};
 			name = Debug;
 		};
+		6BE2CBE6E89B0E0AEC5AE7F0 /* iOS app Debug */ = {
+			"isa" = "XCBuildConfiguration";
+			"baseConfigurationReference" = "99CF2D132C375A36C5CB2701";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Config/iOS.entitlements";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Config/iOS-App-Info.plist";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(SONGLICH_IOS_BUNDLE_ID)";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIconiOS";
+			};
+			"name" = "Debug";
+		};
+		8F68179B2B883EF5D7E6543E /* iOS app Release */ = {
+			"isa" = "XCBuildConfiguration";
+			"baseConfigurationReference" = "99CF2D132C375A36C5CB2701";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Config/iOS.entitlements";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Config/iOS-App-Info.plist";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(SONGLICH_IOS_BUNDLE_ID)";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIconiOS";
+			};
+			"name" = "Release";
+		};
+		090D6ADFFD698231FEDC1084 /* iOS widget Debug */ = {
+			"isa" = "XCBuildConfiguration";
+			"baseConfigurationReference" = "99CF2D132C375A36C5CB2701";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Config/iOS.entitlements";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Config/iOS-Widget-Info.plist";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(SONGLICH_IOS_BUNDLE_ID).Widget";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Debug";
+		};
+		EF667A4857A38696D0E3BD93 /* iOS widget Release */ = {
+			"isa" = "XCBuildConfiguration";
+			"baseConfigurationReference" = "99CF2D132C375A36C5CB2701";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Config/iOS.entitlements";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Config/iOS-Widget-Info.plist";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(SONGLICH_IOS_BUNDLE_ID).Widget";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Release";
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -617,6 +1021,24 @@
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
+		};
+		1174C245F870C30422B8A9DC /* iOS app configurations */ = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"6BE2CBE6E89B0E0AEC5AE7F0",
+				"8F68179B2B883EF5D7E6543E",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		40D06BBD503870D392B4030B /* iOS widget configurations */ = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"090D6ADFFD698231FEDC1084",
+				"EF667A4857A38696D0E3BD93",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
 		};
 /* End XCConfigurationList section */
 	};

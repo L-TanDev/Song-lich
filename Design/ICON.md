@@ -7,6 +7,7 @@ Hình gốc được tạo bằng công cụ **imagegen tích hợp**, sau đó 
 - `SongLich-Icon.png`: bản PNG 1024 × 1024 có alpha.
 - `../Assets.xcassets/AppIcon.appiconset`: bộ macOS 16, 32, 128, 256, 512 pt ở 1x và 2x.
 - App target dùng `ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon` ở Debug và Release.
+- Bản iPhone dùng `AppIconiOS.appiconset`, cùng hình gốc được xuất trên nền kem thành RGB 1024 × 1024 không có alpha để phù hợp AppIcon iOS.
 
 ## Prompt tạo hình
 

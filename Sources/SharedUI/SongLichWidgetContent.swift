@@ -1,8 +1,13 @@
+#if os(macOS)
 import AppKit
+#else
+import UIKit
+#endif
 import SwiftUI
 import WidgetKit
 
 enum SongLichColors {
+    #if os(macOS)
     static let background = Color(nsColor: NSColor(name: nil) { appearance in
         appearance.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua
             ? NSColor(calibratedRed: 0.145, green: 0.145, blue: 0.137, alpha: 1)
@@ -15,6 +20,24 @@ enum SongLichColors {
             return dark ? NSColor(calibratedRed: 0.58, green: 0.80, blue: 0.85, alpha: 1) : NSColor(calibratedRed: 0.20, green: 0.42, blue: 0.48, alpha: 1)
         })
     }
+    #else
+    static let background = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.145, green: 0.145, blue: 0.137, alpha: 1)
+            : UIColor(red: 0.980, green: 0.977, blue: 0.965, alpha: 1)
+    })
+    static func accent(_ kind: CalendarKind) -> Color {
+        Color(uiColor: UIColor { traits in
+            let dark = traits.userInterfaceStyle == .dark
+            if kind == .solar {
+                return dark ? UIColor(red: 1, green: 0.60, blue: 0.59, alpha: 1)
+                    : UIColor(red: 0.70, green: 0.24, blue: 0.24, alpha: 1)
+            }
+            return dark ? UIColor(red: 0.58, green: 0.80, blue: 0.85, alpha: 1)
+                : UIColor(red: 0.20, green: 0.42, blue: 0.48, alpha: 1)
+        })
+    }
+    #endif
 }
 
 struct CalendarActionButton<Label: View>: View {
@@ -206,7 +229,7 @@ struct SongLichWidgetContent: View {
     }
 }
 
-private struct CalendarMonthPanel: View {
+struct CalendarMonthPanel: View {
     let kind: CalendarKind
     let selected: CivilDate
     let today: CivilDate
@@ -215,6 +238,7 @@ private struct CalendarMonthPanel: View {
     let isSplit: Bool
     let disabled: Bool
     let onAction: ((CalendarAction) -> Void)?
+    var isApp = false
 
     private var lunarMonth: LunarMonth { VietnameseCalendar.month(containing: selected.dayNumber) }
     private var firstDay: Int {
@@ -232,26 +256,28 @@ private struct CalendarMonthPanel: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text(kind == .solar ? "DƯƠNG LỊCH" : "ÂM LỊCH")
-                .font(.system(size: 9, weight: .semibold)).tracking(0.8).foregroundStyle(accent)
-                .frame(height: 10, alignment: .leading)
-            Text(String(number)).font(.system(size: 44, weight: .regular)).monospacedDigit().foregroundStyle(accent)
-                .frame(height: 47, alignment: .leading)
-            Text(selected.weekdayName).font(.system(size: 10)).foregroundStyle(.secondary).frame(height: 12)
-            Spacer().frame(height: 10)
+                .font(.system(size: isApp ? 11 : 9, weight: .semibold)).tracking(0.8).foregroundStyle(accent)
+                .frame(height: isApp ? 18 : 10, alignment: .leading)
+            if !isApp {
+                Text(String(number)).font(.system(size: 44, weight: .regular)).monospacedDigit().foregroundStyle(accent)
+                    .frame(height: 47, alignment: .leading)
+                Text(selected.weekdayName).font(.system(size: 10)).foregroundStyle(.secondary).frame(height: 12)
+                Spacer().frame(height: 10)
+            }
             HStack(spacing: 1) {
                 monthArrow(-1)
-                Text(title).font(.system(size: isSplit ? 9 : 11, weight: .semibold))
+                Text(title).font(.system(size: isApp ? 16 : (isSplit ? 9 : 11), weight: .semibold))
                     .lineLimit(2).minimumScaleFactor(0.85).multilineTextAlignment(.center).frame(maxWidth: .infinity)
                 monthArrow(1)
             }
-            .frame(height: 24)
+            .frame(height: isApp ? 44 : 24)
             Spacer().frame(height: 4)
             HStack(spacing: 1) {
                 ForEach(["T2", "T3", "T4", "T5", "T6", "T7", "CN"], id: \.self) { value in
-                    Text(value).font(.system(size: 8)).foregroundStyle(.secondary).frame(maxWidth: .infinity)
+                    Text(value).font(.system(size: isApp ? 11 : 8)).foregroundStyle(.secondary).frame(maxWidth: .infinity)
                 }
             }
-            .frame(height: 12)
+            .frame(height: isApp ? 24 : 12)
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 1), count: 7), spacing: 2) {
                 ForEach(0..<42, id: \.self) { position in
                     let day = position - (firstDay % 7) + 1
@@ -271,8 +297,8 @@ private struct CalendarMonthPanel: View {
             : VietnameseCalendar.movingLunarMonth(from: selected, by: offset)
         return CalendarActionButton(.shiftMonth(kind, offset), onAction: onAction) {
             Image(systemName: offset < 0 ? "chevron.left" : "chevron.right")
-                .font(.system(size: 9, weight: .medium)).foregroundStyle(.secondary)
-                .frame(width: 18, height: 24).contentShape(Rectangle())
+                .font(.system(size: isApp ? 14 : 9, weight: .medium)).foregroundStyle(.secondary)
+                .frame(width: isApp ? 44 : 18, height: isApp ? 44 : 24).contentShape(Rectangle())
         }
         .disabled(disabled || destination == selected)
         .accessibilityLabel((offset < 0 ? "Tháng trước, " : "Tháng sau, ") + (kind == .solar ? "dương lịch" : "âm lịch"))
@@ -287,8 +313,8 @@ private struct CalendarMonthPanel: View {
         let isSelected = dayNumber == selected.dayNumber
         return CalendarActionButton(.selectDay(dayNumber), onAction: onAction) {
             VStack(spacing: 0) {
-                Text(String(day)).font(.system(size: isSplit ? 10 : 12, weight: isSelected ? .semibold : .regular))
-                if showsSecondary { Text(String(secondary)).font(.system(size: 7)).foregroundStyle(.secondary) }
+                Text(String(day)).font(.system(size: isApp ? 16 : (isSplit ? 10 : 12), weight: isSelected ? .semibold : .regular))
+                if showsSecondary { Text(String(secondary)).font(.system(size: isApp ? 10 : 7)).foregroundStyle(.secondary) }
             }
             .monospacedDigit()
             .frame(maxWidth: .infinity).frame(height: cellHeight)

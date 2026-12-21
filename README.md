@@ -1,8 +1,10 @@
-# Song lịch cho macOS
+# Song lịch cho macOS và iPhone
 
 <img src="Design/SongLich-Icon.png" width="128" alt="Icon Song lịch: mặt trời và trăng trên một tờ lịch">
 
-Ứng dụng SwiftUI và WidgetKit extension cho lịch âm Việt Nam, với ba chế độ **Dương / Âm / Song lịch**. Mã nguồn chạy ngoại tuyến, không cần API hay thư viện ngoài.
+Ứng dụng SwiftUI và WidgetKit extension cho lịch âm Việt Nam, với ba chế độ **Dương / Âm / Song lịch**, chạy trên **macOS 14+** và **iPhone iOS 17+**. Mã nguồn chạy ngoại tuyến, không cần API hay thư viện ngoài.
+
+**Bản iPhone:** chọn scheme **SongLich iPhone**, chọn một iPhone Simulator hoặc iPhone đã kết nối, rồi nhấn **⌘R**. Xem [IOS.md](IOS.md) để thiết lập, thêm widget và chạy trên điện thoại thật.
 
 Ảnh render từ giao diện SwiftUI: [chế độ sáng](Preview-SongLich.png), [chế độ tối](Preview-SongLich-Dark.png).
 
@@ -18,7 +20,7 @@ open SongLich.xcodeproj
 
 Chọn Signing Team của bạn theo hướng dẫn bên dưới. Chứng chỉ, cấu hình ký cục bộ, file build và dữ liệu sử dụng không được lưu trong repo. Có thể chép `Config/Local.xcconfig.example` thành `Config/Local.xcconfig` để đặt Team riêng trên mỗi máy.
 
-Repo hiện chứa app và widget **macOS**. Chưa có target iPhone hay tính năng đồng bộ iCloud. Dữ liệu chế độ, ngày chọn và tùy chọn hiển thị chỉ lưu cục bộ; clone source hoặc đăng nhập cùng Apple Account không tự chuyển dữ liệu này sang máy khác.
+Repo chứa app và widget riêng cho **macOS** và **iPhone**. Chưa có tính năng đồng bộ iCloud. Dữ liệu chế độ, ngày chọn và tùy chọn hiển thị dùng chung giữa app/widget trên từng thiết bị; clone source hoặc đăng nhập cùng Apple Account không tự chuyển dữ liệu này sang máy khác.
 
 ## Chạy lần đầu trong Xcode
 
@@ -95,6 +97,7 @@ Config/                    Info.plist, entitlements, cấu hình dùng chung
 Sources/CalendarCore/      Ngày dân sự, thiên văn, lịch âm, trạng thái và lưu trữ
 Sources/SharedUI/          Giao diện dùng chung và App Intent
 Sources/App/               Cửa sổ cấu hình, xem trước và đổi ngày
+Sources/iOS/               Giao diện iPhone, đổi ngày và hướng dẫn widget
 Sources/Widget/            Timeline provider, widget và previews
 Tests/                     XCTest, cũng chạy bằng Swift Package Manager
 Scripts/                   Runner kiểm tra lõi cho Command Line Tools
@@ -103,6 +106,8 @@ Scripts/                   Runner kiểm tra lõi cho Command Line Tools
 `selectedDay == nil` nghĩa là theo hôm nay. Ngày cố định được lưu bằng số ngày nguyên, tránh đổi ngày do múi giờ của máy hoặc DST. Timeline chứa hiện tại và bảy mốc nửa đêm UTC+7 tiếp theo. Mỗi thao tác hoàn tất ghi dữ liệu trước khi yêu cầu WidgetKit tải lại.
 
 `StateRepository` dùng file JSON trong App Group, ghi thay thế nguyên tử và khóa `flock` để app và extension không ghi đè mất thay đổi của nhau. Dữ liệu lỗi được hiển thị thành trạng thái cần thiết lập; app có nút đặt lại. Dữ liệu chỉ gồm chế độ xem, ngày chọn và tùy chọn hiển thị.
+
+`CalendarAppModel` được dùng chung bởi app Mac và app iPhone. Giao diện widget và bảng tháng cũng dùng chung; bản iPhone tăng kích thước ô ngày và nút điều hướng để thao tác bằng cảm ứng. Target iPhone dùng cấu hình `Config/iOS.xcconfig` và App Group bắt đầu bằng `group.`, tách khỏi vùng dữ liệu macOS.
 
 ## Phạm vi lịch
 
