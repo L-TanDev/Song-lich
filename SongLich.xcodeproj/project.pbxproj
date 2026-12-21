@@ -1,0 +1,622 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0431F79664C85FF8677EB4E5 /* System/Library/Frameworks/AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0EB652D5FBE6A4EFC9915F /* System/Library/Frameworks/AppIntents.framework */; };
+		08054EDFE640EA68B7A0F094 /* CalendarState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F68E5B2B1884494BC9B52BDA /* CalendarState.swift */; };
+		0F104E3188236D784F972318 /* System/Library/Frameworks/SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12A4B3D6AC4FAB9D19A11202 /* System/Library/Frameworks/SwiftUI.framework */; };
+		2030609FC1D4359024B04A4E /* CalendarCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF5B192FE80F93ACAF2EA928 /* CalendarCoreTests.swift */; };
+		20C0D39794F1921037C96019 /* System/Library/Frameworks/SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12A4B3D6AC4FAB9D19A11202 /* System/Library/Frameworks/SwiftUI.framework */; };
+		465A596107F96DF1CDA388CA /* System/Library/Frameworks/WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 826B0517F094852F30BAF771 /* System/Library/Frameworks/WidgetKit.framework */; };
+		4732DE22A84631B9F55E629B /* StateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C43F795DB9D1CA8340F4C06 /* StateRepository.swift */; };
+		5F9A3EF4614D74FC5CA9080A /* System/Library/Frameworks/WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 826B0517F094852F30BAF771 /* System/Library/Frameworks/WidgetKit.framework */; };
+		79B94858953E7BA2DE29CAD9 /* Astronomy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 927806F63633371371C94187 /* Astronomy.swift */; };
+		7C11AB1852D78AC0508AECCE /* SongLichWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07AC4AEDB21C8BCDBEDB7E74 /* SongLichWidget.swift */; };
+		822B7275DA55583C6C9C2E13 /* StateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C43F795DB9D1CA8340F4C06 /* StateRepository.swift */; };
+		923DE4CFB76C21D51FFCFAE5 /* Astronomy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 927806F63633371371C94187 /* Astronomy.swift */; };
+		9D3FBD9B005BF98FD1136F10 /* CalendarState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F68E5B2B1884494BC9B52BDA /* CalendarState.swift */; };
+		9DFC849F1D23695647FC012C /* VietnameseCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BD89E32ECC2DB1BB46D2AB2 /* VietnameseCalendar.swift */; };
+		9FD40DE65C77AACA4B2D219C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3685E330EC5277A9DD5661C6 /* Assets.xcassets */; };
+		B8BB4677AE316C34CC458AD4 /* VietnameseCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BD89E32ECC2DB1BB46D2AB2 /* VietnameseCalendar.swift */; };
+		B8FF9ED006E0501297AEC61E /* SongLichWidgetContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A15BF0999649A13533BDA2B /* SongLichWidgetContent.swift */; };
+		C447F19D3738C23AA2EDB9B5 /* SongLichWidgetContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A15BF0999649A13533BDA2B /* SongLichWidgetContent.swift */; };
+		D1019F0821B9171CC513CA36 /* CivilDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C43F4A65414B59A403C15F3 /* CivilDate.swift */; };
+		D182AFF1D8A571C5E30FDF83 /* SongLichApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ABF0B64A51C6C3CEDA2EEB2 /* SongLichApp.swift */; };
+		DF721E6B39A9A283513DCD51 /* CalendarWidgetIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CB3F4F30B3C41CE57EE85 /* CalendarWidgetIntent.swift */; };
+		E46630B659951A7D38B030E1 /* System/Library/Frameworks/AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0EB652D5FBE6A4EFC9915F /* System/Library/Frameworks/AppIntents.framework */; };
+		EAFA7FFB8B80E077EDAC8966 /* CivilDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C43F4A65414B59A403C15F3 /* CivilDate.swift */; };
+		F28C5FCADB9C09E19FCF0DC8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3685E330EC5277A9DD5661C6 /* Assets.xcassets */; };
+		F94FFB12CDFE4E5D13040E05 /* CalendarWidgetIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CB3F4F30B3C41CE57EE85 /* CalendarWidgetIntent.swift */; };
+		FB1EA9F939ACC40B6A74BC43 /* SongLichWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F231F6FE549E641636571AA6 /* SongLichWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A26F5DCFA59AD35D8C28216 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C13732C8E715C9BEE4FA51C9;
+			remoteInfo = SongLich;
+		};
+		FEB1F4BBF36C688F8DE16BD8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 704A160D8849979DE00DDB64;
+			remoteInfo = SongLichWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CFFF27C96089B93150F3553B /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FB1EA9F939ACC40B6A74BC43 /* SongLichWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07AC4AEDB21C8BCDBEDB7E74 /* SongLichWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongLichWidget.swift; sourceTree = "<group>"; };
+		12A4B3D6AC4FAB9D19A11202 /* System/Library/Frameworks/SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		1A97E9E7F9AF2B83CA371A7B /* Widget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Widget-Info.plist"; sourceTree = "<group>"; };
+		1C1A9ECA884B56EA96DE6E3A /* VALIDATION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = VALIDATION.md; sourceTree = "<group>"; };
+		23B84D7839E6382A659132A4 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		27C41C8E12BD07758F6E12B6 /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
+		3685E330EC5277A9DD5661C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3C43F4A65414B59A403C15F3 /* CivilDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CivilDate.swift; sourceTree = "<group>"; };
+		3DEA40A2BE3E5F3DA36DCCB7 /* Preview-SongLich-Dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Preview-SongLich-Dark.png"; sourceTree = "<group>"; };
+		4ABF0B64A51C6C3CEDA2EEB2 /* SongLichApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongLichApp.swift; sourceTree = "<group>"; };
+		5A15BF0999649A13533BDA2B /* SongLichWidgetContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongLichWidgetContent.swift; sourceTree = "<group>"; };
+		5BD89E32ECC2DB1BB46D2AB2 /* VietnameseCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VietnameseCalendar.swift; sourceTree = "<group>"; };
+		650CB3F4F30B3C41CE57EE85 /* CalendarWidgetIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWidgetIntent.swift; sourceTree = "<group>"; };
+		6605DF199C24CC512FE189F1 /* check-core.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "check-core.sh"; sourceTree = "<group>"; };
+		6EC7D49EC0DB10C76D8EBBAE /* Preview-SongLich.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Preview-SongLich.png"; sourceTree = "<group>"; };
+		70D166A1EA19A4DF03414FBD /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		76127F5F7EC36DCF897C0870 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "App-Info.plist"; sourceTree = "<group>"; };
+		7CEC5E51E97A1391DC729F34 /* release.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = release.sh; sourceTree = "<group>"; };
+		826B0517F094852F30BAF771 /* System/Library/Frameworks/WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		8BCD5BC4CDFDF0918087C782 /* SongLich.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SongLich.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		927806F63633371371C94187 /* Astronomy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Astronomy.swift; sourceTree = "<group>"; };
+		9C43F795DB9D1CA8340F4C06 /* StateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateRepository.swift; sourceTree = "<group>"; };
+		A5FC18F4FFDCE36E136B9CB1 /* SOURCES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SOURCES.md; sourceTree = "<group>"; };
+		A608E77B5E2805B09CFBD1C6 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		BB0EB652D5FBE6A4EFC9915F /* System/Library/Frameworks/AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
+		DF5B192FE80F93ACAF2EA928 /* CalendarCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarCoreTests.swift; sourceTree = "<group>"; };
+		E547F4B9C9ED79FE7A55A583 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		E6C686BCF73771440947CAC1 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		F219C0274590DA45E4BEF1EA /* SongLichTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SongLichTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F231F6FE549E641636571AA6 /* SongLichWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SongLichWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F68E5B2B1884494BC9B52BDA /* CalendarState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarState.swift; sourceTree = "<group>"; };
+		FAC3D7FB66EBB5C972803112 /* CoreChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreChecks.swift; sourceTree = "<group>"; };
+		FD0A928482901FDE699E39FA /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		176CEE7FAC3733533F8E1A61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20C0D39794F1921037C96019 /* System/Library/Frameworks/SwiftUI.framework in Frameworks */,
+				5F9A3EF4614D74FC5CA9080A /* System/Library/Frameworks/WidgetKit.framework in Frameworks */,
+				0431F79664C85FF8677EB4E5 /* System/Library/Frameworks/AppIntents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61281AC38972581DE3DCDC7F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D8F861FA5EFB38B8732AFA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F104E3188236D784F972318 /* System/Library/Frameworks/SwiftUI.framework in Frameworks */,
+				465A596107F96DF1CDA388CA /* System/Library/Frameworks/WidgetKit.framework in Frameworks */,
+				E46630B659951A7D38B030E1 /* System/Library/Frameworks/AppIntents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2EB56BE3C2D93CDAB0C52E67 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CD598058E1B15FE33925ED4D /* CalendarCore */,
+				FB41A1855A38AA7207CC1FAB /* SharedUI */,
+				FC4A695F02A8A53A129DCB9A /* App */,
+				DF15305CC141D8294713EBA4 /* Widget */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		381E3298B2B8F6CAEB2208B5 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				FAC3D7FB66EBB5C972803112 /* CoreChecks.swift */,
+				6605DF199C24CC512FE189F1 /* check-core.sh */,
+				7CEC5E51E97A1391DC729F34 /* release.sh */,
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		39FDEC1194D94212B871A28B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				DF5B192FE80F93ACAF2EA928 /* CalendarCoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				12A4B3D6AC4FAB9D19A11202 /* System/Library/Frameworks/SwiftUI.framework */,
+				826B0517F094852F30BAF771 /* System/Library/Frameworks/WidgetKit.framework */,
+				BB0EB652D5FBE6A4EFC9915F /* System/Library/Frameworks/AppIntents.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8851142DA56FD885CE668A16 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				76127F5F7EC36DCF897C0870 /* App-Info.plist */,
+				E547F4B9C9ED79FE7A55A583 /* App.entitlements */,
+				70D166A1EA19A4DF03414FBD /* Shared.xcconfig */,
+				1A97E9E7F9AF2B83CA371A7B /* Widget-Info.plist */,
+				FD0A928482901FDE699E39FA /* Widget.entitlements */,
+				23B84D7839E6382A659132A4 /* Local.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				2EB56BE3C2D93CDAB0C52E67 /* Sources */,
+				8851142DA56FD885CE668A16 /* Config */,
+				39FDEC1194D94212B871A28B /* Tests */,
+				381E3298B2B8F6CAEB2208B5 /* Scripts */,
+				3685E330EC5277A9DD5661C6 /* Assets.xcassets */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				FE0A091FDBFB3E9C31B7A1BD /* Products */,
+				E6C686BCF73771440947CAC1 /* README.md */,
+				A5FC18F4FFDCE36E136B9CB1 /* SOURCES.md */,
+				1C1A9ECA884B56EA96DE6E3A /* VALIDATION.md */,
+				A608E77B5E2805B09CFBD1C6 /* Package.swift */,
+				6EC7D49EC0DB10C76D8EBBAE /* Preview-SongLich.png */,
+				3DEA40A2BE3E5F3DA36DCCB7 /* Preview-SongLich-Dark.png */,
+				27C41C8E12BD07758F6E12B6 /* RELEASE.md */,
+			);
+			sourceTree = "<group>";
+		};
+		CD598058E1B15FE33925ED4D /* CalendarCore */ = {
+			isa = PBXGroup;
+			children = (
+				927806F63633371371C94187 /* Astronomy.swift */,
+				F68E5B2B1884494BC9B52BDA /* CalendarState.swift */,
+				3C43F4A65414B59A403C15F3 /* CivilDate.swift */,
+				9C43F795DB9D1CA8340F4C06 /* StateRepository.swift */,
+				5BD89E32ECC2DB1BB46D2AB2 /* VietnameseCalendar.swift */,
+			);
+			path = CalendarCore;
+			sourceTree = "<group>";
+		};
+		DF15305CC141D8294713EBA4 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				07AC4AEDB21C8BCDBEDB7E74 /* SongLichWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		FB41A1855A38AA7207CC1FAB /* SharedUI */ = {
+			isa = PBXGroup;
+			children = (
+				650CB3F4F30B3C41CE57EE85 /* CalendarWidgetIntent.swift */,
+				5A15BF0999649A13533BDA2B /* SongLichWidgetContent.swift */,
+			);
+			path = SharedUI;
+			sourceTree = "<group>";
+		};
+		FC4A695F02A8A53A129DCB9A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4ABF0B64A51C6C3CEDA2EEB2 /* SongLichApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8BCD5BC4CDFDF0918087C782 /* SongLich.app */,
+				F231F6FE549E641636571AA6 /* SongLichWidget.appex */,
+				F219C0274590DA45E4BEF1EA /* SongLichTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		64BCB755386F844C96A2A5B0 /* SongLichTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70005828D95224709FEC5B2 /* Build configuration list for PBXNativeTarget "SongLichTests" */;
+			buildPhases = (
+				B1CA1E2840A9FF8031C6060C /* Sources */,
+				61281AC38972581DE3DCDC7F /* Frameworks */,
+				4712941D0B163D28E93AAC58 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33D843AAE4BD69102B557DB6 /* PBXTargetDependency */,
+			);
+			name = SongLichTests;
+			productName = SongLichTests;
+			productReference = F219C0274590DA45E4BEF1EA /* SongLichTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		704A160D8849979DE00DDB64 /* SongLichWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7506B74B5CD11E4F363B2D7 /* Build configuration list for PBXNativeTarget "SongLichWidget" */;
+			buildPhases = (
+				2B06C9CBB29A1A89EAECE76F /* Sources */,
+				176CEE7FAC3733533F8E1A61 /* Frameworks */,
+				8A0F73B9AE13773D695B407A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SongLichWidget;
+			productName = SongLichWidget;
+			productReference = F231F6FE549E641636571AA6 /* SongLichWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C13732C8E715C9BEE4FA51C9 /* SongLich */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0917B3595A8C330F80CA6C1 /* Build configuration list for PBXNativeTarget "SongLich" */;
+			buildPhases = (
+				51E0BC8D3E08625C4CE4352A /* Sources */,
+				8D8F861FA5EFB38B8732AFA8 /* Frameworks */,
+				85F35DD94D526A5181BB8FBF /* Resources */,
+				CFFF27C96089B93150F3553B /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC1BC9E69D04F456C33A6106 /* PBXTargetDependency */,
+			);
+			name = SongLich;
+			productName = SongLich;
+			productReference = 8BCD5BC4CDFDF0918087C782 /* SongLich.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					64BCB755386F844C96A2A5B0 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+						TestTargetID = C13732C8E715C9BEE4FA51C9;
+					};
+					704A160D8849979DE00DDB64 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.Sandbox = {
+								enabled = 1;
+							};
+						};
+					};
+					C13732C8E715C9BEE4FA51C9 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.Sandbox = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 49EA05A46B1A86EA7E413B43 /* Build configuration list for PBXProject "SongLich" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FE0A091FDBFB3E9C31B7A1BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C13732C8E715C9BEE4FA51C9 /* SongLich */,
+				704A160D8849979DE00DDB64 /* SongLichWidget */,
+				64BCB755386F844C96A2A5B0 /* SongLichTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4712941D0B163D28E93AAC58 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85F35DD94D526A5181BB8FBF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F28C5FCADB9C09E19FCF0DC8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A0F73B9AE13773D695B407A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FD40DE65C77AACA4B2D219C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B06C9CBB29A1A89EAECE76F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				923DE4CFB76C21D51FFCFAE5 /* Astronomy.swift in Sources */,
+				9D3FBD9B005BF98FD1136F10 /* CalendarState.swift in Sources */,
+				EAFA7FFB8B80E077EDAC8966 /* CivilDate.swift in Sources */,
+				4732DE22A84631B9F55E629B /* StateRepository.swift in Sources */,
+				9DFC849F1D23695647FC012C /* VietnameseCalendar.swift in Sources */,
+				F94FFB12CDFE4E5D13040E05 /* CalendarWidgetIntent.swift in Sources */,
+				B8FF9ED006E0501297AEC61E /* SongLichWidgetContent.swift in Sources */,
+				7C11AB1852D78AC0508AECCE /* SongLichWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E0BC8D3E08625C4CE4352A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79B94858953E7BA2DE29CAD9 /* Astronomy.swift in Sources */,
+				08054EDFE640EA68B7A0F094 /* CalendarState.swift in Sources */,
+				D1019F0821B9171CC513CA36 /* CivilDate.swift in Sources */,
+				822B7275DA55583C6C9C2E13 /* StateRepository.swift in Sources */,
+				B8BB4677AE316C34CC458AD4 /* VietnameseCalendar.swift in Sources */,
+				DF721E6B39A9A283513DCD51 /* CalendarWidgetIntent.swift in Sources */,
+				C447F19D3738C23AA2EDB9B5 /* SongLichWidgetContent.swift in Sources */,
+				D182AFF1D8A571C5E30FDF83 /* SongLichApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1CA1E2840A9FF8031C6060C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2030609FC1D4359024B04A4E /* CalendarCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		33D843AAE4BD69102B557DB6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C13732C8E715C9BEE4FA51C9 /* SongLich */;
+			targetProxy = 1A26F5DCFA59AD35D8C28216 /* PBXContainerItemProxy */;
+		};
+		AC1BC9E69D04F456C33A6106 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 704A160D8849979DE00DDB64 /* SongLichWidget */;
+			targetProxy = FEB1F4BBF36C688F8DE16BD8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		006C31641423212210CA99FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID).Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SongLich.app/Contents/MacOS/SongLich";
+			};
+			name = Release;
+		};
+		3E5AB4C46ECE61343B5C9900 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID).Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SongLich.app/Contents/MacOS/SongLich";
+			};
+			name = Debug;
+		};
+		6491C04CAD8BB97D7DFC22F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		683DC4C02CF3A4C3C5BE100F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 70D166A1EA19A4DF03414FBD /* Shared.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		74AF4DD180F6E1329A6E3E3E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID).Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		843302E998F615868C358F42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 70D166A1EA19A4DF03414FBD /* Shared.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A8982A8F368A5521889C5908 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID).Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		EB3E0F378D1EAAA813E8D36B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SONGLICH_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		49EA05A46B1A86EA7E413B43 /* Build configuration list for PBXProject "SongLich" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				843302E998F615868C358F42 /* Debug */,
+				683DC4C02CF3A4C3C5BE100F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0917B3595A8C330F80CA6C1 /* Build configuration list for PBXNativeTarget "SongLich" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB3E0F378D1EAAA813E8D36B /* Debug */,
+				6491C04CAD8BB97D7DFC22F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70005828D95224709FEC5B2 /* Build configuration list for PBXNativeTarget "SongLichTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E5AB4C46ECE61343B5C9900 /* Debug */,
+				006C31641423212210CA99FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7506B74B5CD11E4F363B2D7 /* Build configuration list for PBXNativeTarget "SongLichWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8982A8F368A5521889C5908 /* Debug */,
+				74AF4DD180F6E1329A6E3E3E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig and replace the Team ID from Xcode.
+// You can instead select Team in Xcode or pass --team to Scripts/release.sh.
+DEVELOPMENT_TEAM = YOURTEAMID
+
+// Optional custom bundle identifier:
+// SONGLICH_BUNDLE_ID = com.tenban.SongLich

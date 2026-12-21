@@ -1,0 +1,30 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+Config/Local.xcconfig
+
+# Build and release artifacts
+build/
+*.app/
+*.appex/
+*.xcarchive/
+*.dSYM/
+*.ipa
+*.zip
+*.log
+
+# Signing material and local secrets
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+!.env.example
