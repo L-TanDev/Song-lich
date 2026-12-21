@@ -1,5 +1,7 @@
 # Song lịch cho macOS
 
+<img src="Design/SongLich-Icon.png" width="128" alt="Icon Song lịch: mặt trời và trăng trên một tờ lịch">
+
 Ứng dụng SwiftUI và WidgetKit extension cho lịch âm Việt Nam, với ba chế độ **Dương / Âm / Song lịch**. Mã nguồn chạy ngoại tuyến, không cần API hay thư viện ngoài.
 
 Ảnh render từ giao diện SwiftUI: [chế độ sáng](Preview-SongLich.png), [chế độ tối](Preview-SongLich-Dark.png).
@@ -53,6 +55,7 @@ Project dùng dạng App Group dành cho macOS **`TEAMID.tên-nhóm`**, có th�
 - Chọn một ngày hoặc chuyển tháng sẽ giữ ngày đó để tra cứu, đến khi bấm Hôm nay.
 - Bộ chọn ngày dương và bộ đổi âm → dương trong app, có lựa chọn tháng nhuận riêng.
 - Giao diện sáng/tối, nhãn VoiceOver cho ngày âm/dương và trạng thái chọn.
+- Icon ứng dụng riêng, gồm đủ kích thước 16–1024 px cho Finder và Dock.
 - Lưu lựa chọn qua lần khởi động lại; app và các widget dùng chung chế độ, ngày và tùy chọn ngày phụ.
 
 Nút mũi tên trên mỗi bảng đi theo lịch của bảng đó. Ví dụ, chuyển sang tháng âm kế tiếp sẽ đi qua tháng nhuận nếu có. Ngày 30 sẽ được giảm xuống 29 nếu tháng đích chỉ có 29 ngày.
